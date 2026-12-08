@@ -12,6 +12,7 @@ my every day activities on leetcode since 4 September 2026
 | [0792-binary-search](https://github.com/shivayarana/LeetCode/tree/master/0792-binary-search) |
 | [0835-linked-list-components](https://github.com/shivayarana/LeetCode/tree/master/0835-linked-list-components) |
 | [0860-design-circular-queue](https://github.com/shivayarana/LeetCode/tree/master/0860-design-circular-queue) |
+| [1046-max-consecutive-ones-iii](https://github.com/shivayarana/LeetCode/tree/master/1046-max-consecutive-ones-iii) |
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shivayarana/LeetCode/tree/master/1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 ## Linked List
 |  |
@@ -76,6 +77,7 @@ my every day activities on leetcode since 4 September 2026
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shivayarana/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0792-binary-search](https://github.com/shivayarana/LeetCode/tree/master/0792-binary-search) |
+| [1046-max-consecutive-ones-iii](https://github.com/shivayarana/LeetCode/tree/master/1046-max-consecutive-ones-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -115,6 +117,7 @@ my every day activities on leetcode since 4 September 2026
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/shivayarana/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [1046-max-consecutive-ones-iii](https://github.com/shivayarana/LeetCode/tree/master/1046-max-consecutive-ones-iii) |
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shivayarana/LeetCode/tree/master/1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivayarana/LeetCode/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1987-substrings-of-size-three-with-distinct-characters](https://github.com/shivayarana/LeetCode/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
@@ -122,4 +125,8 @@ my every day activities on leetcode since 4 September 2026
 |  |
 | ------- |
 | [1987-substrings-of-size-three-with-distinct-characters](https://github.com/shivayarana/LeetCode/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
+## Prefix Sum
+|  |
+| ------- |
+| [1046-max-consecutive-ones-iii](https://github.com/shivayarana/LeetCode/tree/master/1046-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
